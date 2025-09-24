@@ -1,0 +1,8 @@
+# Ignore logs, environment files, and system files
+*.log
+*.env
+/vendor/
+/node_modules/
+*.zip
+*.tar.gz
+.DS_Store
